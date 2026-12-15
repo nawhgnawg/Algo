@@ -1,0 +1,13 @@
+arr = list(map(int, input().split()))
+
+arr.sort()
+
+a, b = arr[0], arr[1]   # a, b는 가장 작은 두 닶
+sum_cd = arr[-1] - a - b    # b + c는 가장 큰 값에서 a, b를 뺀 값
+
+# b + c + d , a + c + d, a + b + d 순으로 크다
+d = arr[-4] - a - b
+c = sum_cd - d
+
+print(a, b, c, d)
+
