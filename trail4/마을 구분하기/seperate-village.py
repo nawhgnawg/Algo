@@ -1,3 +1,5 @@
+# dfs 사용
+
 n = int(input())
 grid = [list(map(int, input().split())) for _ in range(n)]
 
